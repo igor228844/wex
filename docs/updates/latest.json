@@ -1,0 +1,9 @@
+{
+  "version": "1.0.1",
+  "url": "https://github.com/igor228844/wex/releases/download/v1.0.1/Wex-1.0.1.exe",
+  "sha256": "d1831612aadfd295854956da7c1e3f90862d70bd9f2ce7dc271737dd4358d89d",
+  "size": 68707052,
+  "notes": "Добавлена картинка версии 1.16.5. Обновления лаунчера и каталог версий теперь раздаются через GitHub.",
+  "mandatory": false,
+  "published": "2026-12-21"
+}
