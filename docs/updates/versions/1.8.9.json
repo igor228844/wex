@@ -1,0 +1,21 @@
+{
+  "key": "1.8.9",
+  "id": "1.8.9-forge",
+  "displayName": "1.8.9",
+  "loader": "forge-1.8.9-11.15.1.2318",
+  "mainClass": "net.minecraft.launchwrapper.Launch",
+  "javaVersion": 8,
+  "bat": "run-1.8.9.bat",
+  "batUrl": "https://github.com/igor228844/wex/releases/download/v1.0.1/run-1.8.9.bat",
+  "batSha256": "76f010670dfc7c73bee4fc39c3eb297c5fcb9cde76052f2775c0885a68f21288",
+  "files": [
+    {
+      "path": "data/Wex-1.8.9-data.zip",
+      "url": "https://github.com/igor228844/wex/releases/download/v1.0.1/Wex-1.8.9-data.zip",
+      "sha256": "f97e891611fbbdfe7205d02a22db0cd70a9ad461ea3e3b7d4e65502eebf16b3b",
+      "size": 245624695,
+      "type": "zip",
+      "extractTo": "."
+    }
+  ]
+}
