@@ -1,0 +1,12 @@
+{
+  "key": "1.16.5",
+  "id": "1.16.5",
+  "displayName": "1.16.5",
+  "loader": "forge-1.16.5",
+  "mainClass": "cpw.mods.bootstraplauncher.BootstrapLauncher",
+  "javaVersion": 21,
+  "bat": "run-1.16.5.bat",
+  "status": "soon",
+  "available": false,
+  "files": []
+}
